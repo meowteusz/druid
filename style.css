@@ -43,7 +43,8 @@ mark { background: var(--accent); color: var(--hot); font-size: 13px; font-weigh
 
 .route { display: flex; gap: 4px; margin: 22px 0; }
 .route div { background: var(--accent); color: var(--hot); padding: 16px 18px; }
-.days div { flex: 1; }
+.days { flex-wrap: wrap; }
+.days div { flex: 1 1 200px; }
 .route b { font-size: 20px; }
 .route p { margin: 6px 0 0; }
 footer { padding-block: 32px; color: var(--dim); font-size: 15px; }
@@ -56,5 +57,6 @@ footer { padding-block: 32px; color: var(--dim); font-size: 15px; }
 @media (max-width: 640px) {
   th, td { padding: 9px 7px; font-size: 14px; }
   .route { flex-direction: column; }
+  .days div { flex: none; }
 }
 label .deal { color: var(--text); margin-top: 4px; }
